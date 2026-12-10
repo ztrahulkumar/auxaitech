@@ -1,0 +1,211 @@
+.dropdown-item {
+  color: #177795;
+  border-radius: 6px;
+  transition: all 0.35s ease;
+  position: relative;
+  /* display: inline-block; */
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 15px;
+}
+.nav-link {
+  color: #333;
+  margin: 0 4.5rem;
+  font-weight: 500;
+}
+.dropdown-menu li {
+  width: 100%;
+  overflow: hidden;
+}
+.dropdown-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #00c4a7; /* apna color */
+  /* transition: width 0.4s ease; */
+  transition: width 0.4s ease-in-out;
+}
+.dropdown-item:hover::after {
+  width: 100%;
+}
+
+.dropdown-item:hover {
+  background: rgba(0, 188, 212, 0.1);
+  color: #00c853 !important;
+  padding-right: 0.5rem;
+}
+.dropdown-menu {
+  background-color: none;
+  border-radius: 10px;
+  border: none;
+  box-shadow: none;
+  display: none !important;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0;
+  opacity: 0;
+  min-width: 100%;
+  white-space: nowrap;
+  z-index: 1050;
+}
+.navbar:hover::before {
+  height: 450px;
+  background: #fff;
+}
+.navbar-nav .nav-link {
+  color: #177795;
+  font-weight: 500;
+  margin-left: 0.5rem;
+}
+.dropdown-item {
+  white-space: nowrap;
+  padding-left: 1rem;
+}
+
+.nav-link:hover {
+  color: #00c853 !important;
+}
+.navbar-nav .nav-item:not(.dropdown) .nav-link {
+  position: relative;
+}
+.navbar-nav .nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #00c4a7;
+  transition: width 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover::before {
+  width: 100%;
+}
+.navbar:hover::before {
+  background-image: url("../assets/nav-bar-bg.png"); /* Image ka URL yahan dalein */
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: 400px auto; /* Width 200px aur height auto */
+  background-color: #fff; /* Purana background color barkarar rahega */
+}
+
+.google-btn-lang-pill {
+  border: 1px solid #00c853;
+  color: #00c853;
+}
+
+/* Responsive adjustment: Choti screens (Mobiles) ke liye image size kam karna */
+@media (max-width: 768px) {
+  .navbar:hover::before {
+    background-size: 120px auto; /* Mobile par image thodi choti dikhegi */
+  }
+}
+
+/* Extra small screens ke liye agar image hide karni ho */
+@media (max-width: 480px) {
+  .navbar:hover::before {
+    background-image: none; /* Screen bahut choti ho toh image hata sakte hain space ke liye */
+  }
+}
+
+/* =========================field-managment-css====================== */
+/* style.css-1416 */
+.benefit-icon img {
+  width: 40px;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+.right-column {
+  padding: 30px 0px 0px 0px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  background-color: #fff;
+  padding: 10px 10px 10px 15px;
+  border-radius: 5px;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+.hero-overlay h1 {
+  color: #fff;
+  font-size: clamp(32px, 5vw + 1rem, 48px);
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+/* }
+.hero-banner {
+  position: relative;
+}
+
+.solutions-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center; 
+}
+
+.solutions-hero-overlay .container {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: flex-start;
+}
+
+Heading
+.solutions-hero-overlay h1 {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+Subheading
+.solutions-hero-overlay p {
+  color: #fff;
+  font-size: 18px;
+  max-width: 600px;
+}
+
+🔽 Responsive
+@media (max-width: 992px) {
+  .solutions-hero-overlay h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  .solutions-hero-overlay h1 {
+    font-size: 28px;
+  }
+
+  .solutions-hero-overlay p {
+    font-size: 14px;
+  }
+} */

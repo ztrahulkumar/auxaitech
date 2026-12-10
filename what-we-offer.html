@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>
+      Owl Carousel | Left Aligned Cards | RTL Reverse Play | Gradient Hover
+    </title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- Owl Carousel 2 CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: linear-gradient(145deg, #f8fafc 0%, #eff3f8 100%);
+        font-family: "Inter", sans-serif;
+        padding: 60px 24px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* main carousel container */
+      .carousel-container {
+        max-width: 1400px;
+        width: 100%;
+        margin: 0 auto;
+        position: relative;
+        padding: 20px 10px 60px 10px;
+      }
+
+      /* custom card styling - LEFT ALIGNMENT */
+      .service-card {
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 32px 28px 36px 28px;
+        margin: 12px 10px;
+        text-align: left; /* LEFT ALIGNMENT for all content */
+        transition: all 0.35s ease;
+        box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* gradient overlay on hover - green & blue gradient */
+      .service-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #2bff88, #1a6eff);
+        opacity: 0;
+        transition: opacity 0.45s ease-in-out;
+        z-index: -1;
+        border-radius: 28px;
+      }
+
+      .service-card:hover::before {
+        opacity: 1;
+      }
+
+      .service-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 28px 40px -16px rgba(31, 110, 255, 0.25);
+      }
+
+      /* hover effects for icon, text, arrow */
+      .service-card:hover .icon-circle {
+        background: white;
+        color: #1f6eff;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+      }
+
+      .service-card:hover h3 {
+        color: white;
+      }
+
+      .service-card:hover p {
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .service-card:hover .arrow-circle {
+        background: white;
+        color: #1f6eff;
+        transform: translateX(5px);
+      }
+
+      /* icon circle (top) - left aligned */
+      .icon-circle {
+        width: 72px;
+        height: 72px;
+        background: linear-gradient(135deg, #eef2ff, #e6edfc);
+        border-radius: 24px; /* slightly rounded square style but still circle? making modern shape, but requirement circle background - making circle! */
+        border-radius: 50%; /* perfect circle as required */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 22px 0; /* left aligned so margin-left:0 */
+        transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        font-size: 34px;
+        color: #1f6eff;
+        box-shadow: 0 8px 18px rgba(31, 110, 255, 0.12);
+      }
+
+      /* heading - left aligned */
+      .service-card h3 {
+        font-size: 1.65rem;
+        font-weight: 700;
+        margin-bottom: 14px;
+        transition: color 0.25s ease;
+        color: #0a2540;
+        letter-spacing: -0.3px;
+        line-height: 1.3;
+      }
+
+      /* paragraph text - left aligned with decent spacing */
+      .service-card p {
+        color: #4a5568;
+        line-height: 1.6;
+        font-weight: 400;
+        margin-bottom: 28px;
+        transition: color 0.25s ease;
+        font-size: 0.95rem;
+        text-align: left;
+        flex: 1;
+      }
+
+      /* arrow icon in circle (bottom left) */
+      .arrow-circle {
+        width: 48px;
+        height: 48px;
+        background: #f0f4fc;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: #1f6eff;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        margin-top: 8px;
+        align-self: flex-start; /* left alignment for arrow */
+      }
+
+      /* optional decorative but arrow not a link, just visual */
+      .card-link {
+        text-decoration: none;
+      }
+
+      /* Owl dots / indicators modern style */
+      .owl-theme .owl-dots {
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        right: 0;
+        margin-top: 20px;
+      }
+
+      .owl-theme .owl-dots .owl-dot span {
+        background: #cbd5e1;
+        width: 10px;
+        height: 10px;
+        margin: 0 6px;
+        transition: all 0.25s;
+        border-radius: 20px;
+      }
+
+      .owl-theme .owl-dots .owl-dot.active span,
+      .owl-theme .owl-dots .owl-dot:hover span {
+        background: #1f6eff;
+        width: 28px;
+        box-shadow: 0 0 6px rgba(31, 110, 255, 0.5);
+      }
+
+      /* hide default navigation arrows for clean look */
+      .owl-theme .owl-nav {
+        display: none;
+      }
+
+      /* responsive adjustments for left aligned cards */
+      @media (max-width: 1200px) {
+        .service-card h3 {
+          font-size: 1.5rem;
+        }
+        .icon-circle {
+          width: 68px;
+          height: 68px;
+          font-size: 30px;
+        }
+        .service-card {
+          padding: 28px 24px 32px;
+        }
+      }
+
+      @media (max-width: 992px) {
+        .service-card h3 {
+          font-size: 1.4rem;
+        }
+        .service-card p {
+          font-size: 0.9rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .carousel-container {
+          padding: 10px 5px 55px 5px;
+        }
+        .service-card {
+          padding: 24px 20px 28px;
+          margin: 8px 6px;
+        }
+        .service-card h3 {
+          font-size: 1.35rem;
+        }
+        .icon-circle {
+          width: 60px;
+          height: 60px;
+          font-size: 28px;
+          margin-bottom: 18px;
+        }
+        .arrow-circle {
+          width: 44px;
+          height: 44px;
+          font-size: 20px;
+        }
+      }
+
+      /* section title optional */
+      .section-title {
+        text-align: center;
+        margin-bottom: 28px;
+      }
+      .section-title h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        background: linear-gradient(120deg, #136b5e, #1f5bc2);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        letter-spacing: -0.5px;
+      }
+      .section-title p {
+        color: #5a6874;
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="carousel-container">
+      <div class="section-title">
+        <h2>✨ Expert Solutions</h2>
+        <p>Left-aligned modern cards • Smooth RTL reverse autoplay</p>
+      </div>
+
+      <!-- Owl Carousel wrapper -->
+      <div class="owl-carousel owl-theme" id="services-carousel">
+        <!-- 6 cards - all with LEFT ALIGNMENT: icon (circle), heading, paragraph (good length), bottom arrow circle -->
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-microchip"></i>
+          </div>
+          <h3>Product Development</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. End-to-end product engineering, rapid prototyping and
+            scalable MVP strategies that drive market impact.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-pen-fancy"></i>
+          </div>
+          <h3>UI/UX Designing</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. Morbi elegant interfaces, user research, wireframing and
+            creating seamless digital experiences with empathy.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-chart-simple"></i>
+          </div>
+          <h3>Data Analysis</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. Nerum real-time analytics, predictive modeling and
+            business intelligence to unlock hidden growth opportunities.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-megaphone"></i>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. Nerum performance marketing, SEO, social media strategy &
+            data-driven campaigns for brand authority.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-cloud-arrow-up"></i>
+          </div>
+          <h3>Cloud Solutions</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. Nerum cloud-native architecture, AWS/Azure deployments and
+            serverless transformation for enterprises.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-circle">
+            <i class="fas fa-lock"></i>
+          </div>
+          <h3>Cyber Security</h3>
+          <p>
+            Nostrum exercitationem ae ullam corporis suscipit laboriosam
+            aliruiea. Nerum 360° threat protection, compliance audits and
+            zero-trust implementation to safeguard assets.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- jQuery + Owl Carousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        $("#services-carousel").owlCarousel({
+          loop: true, // infinite loop
+          margin: 24, // spacing between cards
+          nav: false, // no prev/next arrows, only bottom indicators
+          dots: true, // indicator bullets (as per requirement)
+          autoplay: true,
+          autoplayTimeout: 2600, // smooth autoplay transition
+          autoplayHoverPause: true,
+          autoplaySpeed: 650,
+          smartSpeed: 600,
+          rtl: true, // RIGHT TO LEFT direction for reverse play effect
+          // The carousel moves from right to left automatically because of rtl:true
+          // Items flow in RTL mode, so autoplay gives a "reverse" direction feel compared to default LTR
+          responsive: {
+            0: {
+              items: 1,
+              margin: 12,
+              stagePadding: 8,
+            },
+            600: {
+              items: 2,
+              margin: 16,
+            },
+            900: {
+              items: 3,
+              margin: 20,
+            },
+            1200: {
+              items: 4, // 4 boxes visible on large screens as required
+              margin: 24,
+            },
+          },
+        });
+      });
+    </script>
+
+    <!-- 
+  Updates made as requested:
+  1. All cards now have LEFT ALIGNMENT for heading, paragraph, icon circle, and arrow icon.
+  2. Paragraph length increased: each card has more descriptive text (longer paragraph) under heading.
+  3. Autoplay direction: rtl: true ensures RIGHT-TO-LEFT movement, giving a reverse play effect (carousel slides items from right to left automatically).
+  4. Added hover gradient overlay (green and blue gradient) same as previous.
+  5. Bottom indicators (dots) remain functional.
+  6. Fully responsive (mobile to desktop shows 1,2,3,4 items accordingly).
+  7. Icon in circle background at top, arrow icon in circle at bottom left aligned.
+-->
+  </body>
+</html>

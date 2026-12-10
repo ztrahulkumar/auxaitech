@@ -1,0 +1,1490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Auxai</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="http://103.127.29.123/auxaitech/css/style.css?var=1774074960"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/add.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+    <script
+      type="text/javascript"
+      src="https://translate.google.com/translate_a/element.js?cb=loadGoogleTranslate"
+    ></script>
+
+    <script>
+      function loadGoogleTranslate() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "en", includedLanguages: "en,ar" },
+          "google_element",
+        );
+      }
+    </script>
+    <style>
+      #google_element {
+        height: 26px !important;
+        overflow: hidden !important;
+      }
+
+      select .goog-te-combo {
+        border-radius: 6px;
+      }
+    </style>
+    <!-- carousel css -->
+    <style>
+           /* main carousel container */
+      .carousel-container {
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+        position: relative;
+        padding: 20px 10px 50px 10px;
+      }
+      /* custom card styling */
+      .field-service-card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 32px 24px 36px 24px;
+        margin: 12px 10px;
+        text-align: left;
+        transition: all 0.3s ease;
+        /* box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08); */
+        position: relative;
+        z-index: 1;
+        backdrop-filter: blur(0px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+        height: 100%; /* Parent flexbox se full height lega */
+    overflow: visible !important; /* Agar shadow ya border cut ho raha ho */
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+      }
+
+      /* gradient overlay that appears on hover (green & blue gradient) */
+      .field-service-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        /* background: linear-gradient(135deg, #2bff88, #1a6eff); */
+        background: linear-gradient(45deg, #1fa2ff, #a6ffaf);
+        opacity: 0;
+        transition: opacity 0.45s ease-in-out;
+        z-index: -1;
+        border-radius: 10px;
+      }
+      .owl-carousel.owl-rtl .owl-item {
+        float: right;
+        display: flex;
+        flex: 1 0 auto;
+        /* margin-left: 5px !important; */
+      }
+
+      .owl-carousel .owl-stage {
+        transform: translate3d(2457px, 0px, 0px);
+        transition: 0.7s;
+        width: 4914px;
+        display: flex !important;
+        position: relative;
+        -ms-touch-action: pan-Y;
+        touch-action: manipulation;
+        -moz-backface-visibility: hidden;
+      }
+      .field-service-card:hover::before {
+        opacity: 1;
+      }
+
+      /* make text & icons pop on hover with slight color shift */
+      .field-service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 28px 40px -16px rgba(0, 100, 100, 0.3);
+      }
+
+      .field-service-card:hover .icon-circle {
+        background: white;
+        color: #19a1cd;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .field-service-card:hover h3 {
+        color: white;
+      }
+
+      .field-service-card:hover p {
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .service-card:hover .arrow-circle {
+        background: white;
+        color: #19a1cd;
+        transform: translateX(4px);
+      }
+
+      /* icon circle (top) */
+      .icon-circle {
+        width: 80px;
+        height: 80px;
+        margin-left: 0 !important;
+        margin-right: auto !important;
+        background: linear-gradient(45deg, #1fa2ff, #a6ffaf);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 20px 0;
+        font-size: 36px;
+        /* color: #19a1cd; */
+        color: #fff;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.02);
+        margin: 0 0 20px 0;
+        display: flex;
+      }
+
+      /* heading */
+      .field-service-card h3 {
+        font-size: 1.7rem;
+        font-weight: 700;
+        margin-bottom: 16px;
+        transition: color 0.25s ease;
+        color: #4a5568;
+        letter-spacing: -0.3px;
+        text-align: left;
+        /* min-height: 60px; */
+      }
+
+      /* paragraph text */
+      .field-service-card p {
+        color: #4b5563;
+        line-height: 1.55;
+        font-weight: 400;
+        margin-bottom: 28px;
+        transition: color 0.25s ease;
+        font-size: 0.95rem;
+        padding: 0 4px;
+        text-align: left;
+      }
+
+      /* arrow icon in circle (bottom) */
+      .arrow-circle {
+        width: 48px;
+        height: 48px;
+        background: linear-gradient(45deg, #1fa2ff, #a6ffaf);
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: #fff;
+        /* color: #19a1cd; */
+        transition: all 0.25s ease;
+        cursor: pointer;
+        margin-top: 4px;
+        margin-top: auto;
+        margin-right: auto;
+        margin-bottom: 5px;
+        align-self: flex-start;
+      }
+
+      /* optional subtle link effect but just decorative arrow */
+      .card-link {
+        text-decoration: none;
+      }
+
+      /* owl custom overrides: make nav dots (indicators) look modern */
+      .owl-theme .owl-dots {
+        position: absolute;
+        bottom: -50px;
+        left: 0;
+        right: 0;
+      }
+.owl-carousel {
+    padding-bottom: 30px !important; /* Niche space badhane ke liye */
+    margin-bottom: -30px; /* Layout balance karne ke liye */
+}
+      .owl-theme .owl-dots .owl-dot span {
+        background: #cbd5e1;
+        width: 10px;
+        height: 10px;
+        margin: 0 6px;
+        transition: all 0.2s;
+        border-radius: 20px;
+      }
+
+      .owl-theme .owl-dots .owl-dot.active span,
+      .owl-theme .owl-dots .owl-dot:hover span {
+        background: #19a1cd;
+        width: 28px;
+        box-shadow: 0 0 5px rgba(31, 110, 255, 0.5);
+      }
+
+      /* optional custom nav arrows hidden because we use autoplay + indicator,
+       but we keep Owl's default arrow disabled for clean look */
+      .owl-theme .owl-nav {
+        display: none;
+      }
+
+      /* make carousel responsive: 4 boxes visible on large, less on tablet/mobile */
+      @media (max-width: 1200px) {
+        .field-service-card h3 {
+          font-size: 1.5rem;
+        }
+        .icon-circle {
+          width: 70px;
+          height: 70px;
+          font-size: 32px;
+        }
+      }
+
+      @media (max-width: 992px) {
+        .field-service-card {
+          padding: 28px 20px 32px;
+        }
+        .field-service-card h3 {
+          font-size: 1.4rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .carousel-container {
+          padding: 10px 5px 50px 5px;
+        }
+        .field-service-card {
+          padding: 24px 18px 28px;
+          margin: 8px 6px;
+        }
+        .field-service-card h3 {
+          font-size: 1.3rem;
+        }
+        .icon-circle {
+          width: 64px;
+          height: 64px;
+          font-size: 28px;
+        }
+      }
+
+      /* title / optional header */
+      .section-title {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .section-title h2 {
+        font-size: 2.2rem;
+        font-weight: 700;
+        background: linear-gradient(120deg, #0b2b5c, #12805c);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: #19A1CD;;
+        text-transform: uppercase;
+      }
+      .we-offer-section{
+    padding: 80px 0;
+        background-color: #f1f5f8;
+      }
+      .we-offer-section p{
+        font-size: clamp(1rem, 1.2vw, 1.2rem);
+    line-height: 1.8;
+    max-width: 100%;
+    color: #4a5568;
+    opacity: 0.95;
+    text-wrap: balance;
+      }
+/* why choose us */
+.wcu-title{
+    
+}
+.wcu-main-section{
+    background: linear-gradient(135deg, #00a8cc, #b4ec51);
+}
+.wcu-container { max-width: 1320px; margin: 0 auto; padding: 0 15px; }
+
+.wcu-header { text-align: center; margin-bottom: 40px; }
+.wcu-divider { width: 50px; height: 3px; background: #e31e24; margin: 10px auto; }
+
+.wcu-grid { 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px; 
+}
+
+.wcu-box { display: flex; 
+    align-items: flex-start; 
+    gap: 15px; padding: 10px; 
+    transition: all 0.4s ease;}
+.wcu-box:hover{
+    background: #ffffff38;
+    border-radius: 10px;
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+/* EXTRA BOXES HIDE BY DEFAULT */
+.wcu-box.wcu-extra {
+    display: none;
+}
+
+/* Jab JS se 'show' class milegi tab dikhega */
+.wcu-box.wcu-extra.wcu-show {
+    display: flex !important;
+}
+
+.wcu-icon-wrapper {
+    min-width: 60px; height: 60px;
+    border: 2px solid #fff; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+}
+.wcu-icon { color: #fff; font-size: 20px; }
+.wcu-box-title { font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-weight: 600;
+    line-height: 1.3; }
+.wcu-box-desc { 
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: white;}
+
+.cta-border{
+    border: none;
+}
+.wcu-action-area { text-align: center; margin-top: 30px; }
+
+
+@media (max-width: 768px) { .wcu-grid { grid-template-columns: 1fr; } }
+
+/* call to action */
+
+/* Wrapper for Fixed Background */
+.ax-cta-wrapper {
+    background-image: url('./assets/site-&-field-management.webp'); /* */
+    background-attachment: fixed; /* Image ko fix karne ke liye */
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+}
+
+/* Overlay for Opacity Control */
+.ax-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Yahan se opacity control karein (0.85 means 85% dark overlay) */
+    background-color: rgba(15, 23, 42, 0.85); 
+    z-index: 1;
+}
+
+/* Typography & Colors */
+.ax-subheading {
+    color: #f7941d !important;
+    letter-spacing: 2px;
+}
+
+.ax-main-title {
+    color: #ffffff;
+    letter-spacing: 1px;
+    font-size: clamp(36px, 6vw, 60px);
+}
+
+.ax-description {
+    max-width: 550px;
+}
+
+/* Button Styles - Unique Naming */
+.ax-btn-fill {
+    background: linear-gradient(45deg, #f89b2b, #ff6a00);
+    border: none !important;
+    color: #fff !important;
+    transition: 0.4s;
+}
+
+.ax-btn-fill:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(45deg, #ff6a00, #f89b2b);
+}
+
+.ax-btn-outline {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: #fff !important;
+    transition: 0.4s;
+}
+
+.ax-btn-outline:hover {
+    background-color: #fff !important;
+    color: #181f3e !important;
+    transform: translateY(-3px);
+}
+
+/* Tablet/Mobile View Fix */
+@media (max-width: 991px) {
+    .ax-cta-wrapper {
+        background-attachment: scroll; /* Mobile par parallax smooth nahi hota isliye scroll rakha hai */
+        text-align: left;
+    }
+    .ax-btn-fill, .ax-btn-outline {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER / NAVBAR -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center"
+            href="http://103.127.29.123/auxaitech/"
+          >
+            <!-- simple text logo, chaahe to image bhi use kar sakte hain -->
+            <span class="logo-text"
+              ><img
+                src="http://103.127.29.123/auxaitech/assets/auxai-logo.webp"
+                width="150px"
+                height="60px"
+                alt="logo"
+            /></span>
+          </a>
+
+          <!-- Hamburger button (right side) -->
+          <button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Menu items -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="mainNavbar"
+          >
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="http://103.127.29.123/auxaitech/"
+                  >Home</a
+                >
+              </li>
+
+              <!-- Company dropdown start -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="companyDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Solutions
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/portfolio-managemnet.php"
+                      >Portfolio Management</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/project-controls.php"
+                      >Project Controls</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/field-management.php"
+                      >Field Management</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/data-governance.php"
+                      >Data Governance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/erp.php"
+                      >ERP</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/crm.php"
+                      >CRM</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/data-analytics.php"
+                      >Data Analytics</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/asset-management.php"
+                      >Asset Management</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <!-- Company dropdown end -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="http://103.127.29.123/auxaitech/Services.php"
+                  id="companyDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Services
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/implimentation.php"
+                      >Implementation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/managed-services.php"
+                      >Managed Services</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/migration.php"
+                      >Migration</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/upgrade.php"
+                      >Upgrade</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/strategic-consultancy.php"
+                      >Strategic Consultancy</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="http://103.127.29.123/auxaitech/about-us.php"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="http://103.127.29.123/auxaitech/blog"
+                  >Blog</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="http://103.127.29.123/auxaitech/contact-us.php"
+                  >Contact Us</a
+                >
+              </li>
+              <div class="dropdown google-dropdown">
+                <button
+                  class="btn google-btn-lang-pill dropdown-toggle"
+                  type="button"
+                  id="langDropdown"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    src="assets/globelates.png"
+                    width="18"
+                    height="18"
+                    alt="lang icon"
+                  />
+
+                  <span id="langText">Language</span>
+                </button>
+
+                <ul
+                  class="dropdown-menu google-dropdown-menu"
+                  aria-labelledby="langDropdown"
+                >
+                  <li>
+                    <a
+                      class="dropdown-item google-dropdown-item"
+                      href="#"
+                      data-lang="en"
+                      >English</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item google-dropdown-item"
+                      href="#"
+                      data-lang="hi"
+                      >Arabic</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- END HEADER / NAVBAR -->
+    <!-- HERO SECTION -->
+      <section class="hero-banner">
+        <img
+        src="./assets/site-&-field-management.webp"
+        alt="site-&-field-management"
+      />
+        <div class="hero-overlay">
+            <div class="container">
+          <h1>// Site & field management</h1>
+          <p class="main-description">// Real-Time Field Execution, Tracking & Workforce Coordination</p>
+        </div></div>
+      </section>
+    </section>
+    <!-- ================Start What we offer==================== -->  
+<section class="we-offer-section">
+ <div class="carousel-container">
+      <div class="left-content">
+        <h1 style="text-decoration: none;">// What we offer</h1>
+        <p>Auxai leverages advanced field management technologies to streamline data capture, improve accountability, and connect field operations with enterprise systems:</p>
+      </div>
+
+      <!-- Owl Carousel wrapper -->
+      <div class="owl-carousel owl-theme" id="services-carousel">
+        <!-- 6 cards - each with top icon circle, heading, paragraph, bottom arrow circle -->
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <h3>Novade web and Mobile</h3>
+          <p>
+            for digital site reporting, inspections, quality, and safety management.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <h3>Mobile Field Apps</h3>
+          <p>
+            for real-time updates, photo documentation, geo-tagging, and digital checklists.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>IoT Sensors & QR-based Tracking </h3>
+          <p>
+           to monitor equipment usage, materials movement, and safety compliance.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3>Primavera P6</h3>
+          <p>
+            to align real-time site progress with the project schedule.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-hard-hat"></i>
+          </div>
+          <h3>Primavera Unifier</h3>
+          <p>
+            for integrating field data with cost control, contracts, and approval workflows.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+
+        <div class="field-service-card">
+          <div class="icon-circle">
+            <i class="fas fa-calculator"></i>
+          </div>
+          <h3>Custom Integrations</h3>
+          <p>
+            to consolidate field data into centralized dashboards and enterprise controls.
+          </p>
+          <div class="arrow-circle">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>   
+</section>
+    <!-- ================End What we offer==================== -->
+<!-- ===============Start-why choose us============== -->
+<section class="wcu-main-section tools-section">
+    <div class="wcu-container">
+        <div class="main-heading">
+            <h1 style="text-decoration: none;">// Why Choose Us</h1>
+            <!-- <div class="wcu-divider"></div> -->
+            <p class="main-description">Auxai helps businesses set up field operations that work well with real-world conditions and are digitally enabled. Our implementation and consulting teams make sure that technology adoption goes smoothly and has a measurable effect on operations.</p>
+        </div>
+
+        <div class="wcu-grid" id="wcuGrid">
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-cloud wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Experts in Digital Field Transformation </h3><p class="wcu-box-desc">We set up fully digital field reporting systems for progress, quality, and safety—helping your teams work faster, smarter, and with complete visibility.</p></div>
+            </div>
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-road wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Tailored Mobile Workflows for Every Site</h3><p class="wcu-box-desc">From checklists to approval processes, we configure mobile-ready workflows that align with your construction practices and ensure seamless field execution.</p></div>
+            </div>
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-tools wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Seamless Integration Across All Project Systems</h3><p class="wcu-box-desc">Our solutions connect field apps with Primavera P6, Unifier, ERP platforms, and dashboards—creating a unified data ecosystem for real‑time decision‑making.</p></div>
+            </div>
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-users wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">KPI-Driven Site Performance Management</h3><p class="wcu-box-desc">We help establish clear and measurable KPIs for productivity, quality, and safety so your leadership can track performance effortlessly.</p></div>
+            </div>
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-shield-alt wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Real-Time Dashboards for All Stakeholders </h3><p class="wcu-box-desc">We design intuitive dashboards that deliver live project insights to leadership, project managers, supervisors, and field teams.</p></div>
+            </div>
+            <div class="wcu-box">
+                <div class="wcu-icon-wrapper"><i class="fas fa-chart-bar wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Practical, Hands-On Training for Field Teams </h3><p class="wcu-box-desc">We train contractors, supervisors, and site engineers to use digital tools effectively, ensuring high adoption and smooth field operations.</p></div>
+            </div>
+
+            <div class="wcu-box wcu-extra">
+                <div class="wcu-icon-wrapper"><i class="fas fa-database wcu-icon"></i></div>
+                <div class="wcu-text-content"><h3 class="wcu-box-title">Long-Term Support & Continuous Optimization</h3><p class="wcu-box-desc">Our relationship doesn’t end at implementation—we provide ongoing support, regular audits, and continuous improvements to keep your digital ecosystem running at its best.</p></div>
+            </div>
+            </div>
+        </div>
+        <div class="wcu-action-area">
+            <button id="wcuToggleBtn" class="services-pill cta-border">View More</button>
+        </div>
+    </div>
+</section>
+<!-- ===============End-why choose us============== -->
+
+<!--===================Start call to action=============== -->
+
+<section id="ax-cta-consultation" class="ax-cta-wrapper position-relative overflow-hidden py-5">
+    <div class="ax-bg-overlay"></div>
+
+    <div class="container position-relative" style="z-index: 3;">
+        <div class="row align-items-center justify-content-between">
+            
+            <div class="col-lg-7 text-white mb-4 mb-lg-0">
+                <h6 class="ax-subheading text-uppercase fw-bold mb-2">
+                    Build Better, Faster, Smarter with Our IT Solutions
+                </h6>
+                <h2 class="ax-main-title display-5 fw-bolder mb-3 text-uppercase">
+                    Need a Consultation?
+                </h2>
+                <!-- <p class="ax-description opacity-75 fs-6 mb-0">
+                    Crursus mal suada faci lisis lorem ipsum dolororit more ame ion conseo odio cea the dumm recrea that dolocons.
+                </p> -->
+            </div>
+
+            <div class="col-lg-5">
+                <div class="d-flex flex-wrap gap-3 justify-content-lg-end justify-content-start">
+                    <a href="#" class="btn ax-btn-fill px-4 py-3 rounded-pill fw-bold d-flex align-items-center gap-2">
+                        Contact Us<i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn ax-btn-outline px-4 py-3 rounded-pill fw-bold d-flex align-items-center gap-2">
+                        Get Quote<i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!--===================End call to action=============== -->
+
+    <!-- benefit -->
+    <section class="benefit_bg">
+      <div class="container benefit_c">
+        <!-- Full Width Heading Section -->
+        <div class="main-heading-section left-content">
+          <h1 style="text-decoration: none;">// Organizational benefits</h1>
+          <p class="intro-text">
+            A strong field management system makes operations on the ground more
+            modern and allows for more predictable and efficient project
+            delivery. Organizations can:
+          </p>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="two-column-layout">
+          <!-- Left Column: Benefits List -->
+          <div class="left-column">
+            <ul class="benefits-list">
+              <!-- Benefit 1 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <!-- Replace with your check icon image URL -->
+                  <img src="./assets/fc-icon-1.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Digitize daily reporting for progress, manpower, and
+                    equipment usage.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 2 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-2.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Reduce rework through standardized quality checks and
+                    approvals.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 3 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-3.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Improve site safety with real-time incident logging and
+                    corrective workflows.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 4 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-4.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Track activities, inspections, and handovers with photo and
+                    geo-tagged records.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 5 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-5.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Monitor subcontractor performance with transparent
+                    productivity data.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 6 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-6.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>
+                    Accelerate decision-making with accurate, real-time site
+                    insights.
+                  </p>
+                </div>
+              </li>
+
+              <!-- Benefit 7 -->
+              <li class="benefit-item">
+                <div class="benefit-icon">
+                  <img src="./assets/fc-icon-7.webp" alt="Check Icon" />
+                </div>
+                <div class="benefit-content">
+                  <p>Strengthen compliance with auditable digital trails.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column: Image -->
+          <div class="right-column">
+            <div class="image-container benefit-img">
+              <img
+                src="./assets/F-benefit.webp"
+                alt="Field Management Team Collaboration"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Full Width Section -->
+        <div class="bottom-section">
+          <p>
+            The result is smoother execution, fewer disputes, predictable
+            timelines, and a significant reduction in avoidable project costs.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- =============================Our blog================================= -->
+    <section class="cblog-section">
+      <div class="container">
+        <!-- Heading -->
+        <div class="row mb-5">
+          <div class="col-lg-6">
+            <h2 class="cblog-title">
+              Let’s make your <br>
+              <span>Client Blog</span>
+            </h2>
+          </div>
+        </div>
+
+        <!-- Blog Cards -->
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a href="http://103.127.29.123/auxaitech/blog/building-a-unified-enterprise-pmis-for-portfolio-wide-visibility-and-control">
+                  <img src="http://103.127.29.123/auxaitech/assets/blog/57bf46c625acb414e80aedef19ca5c50.png" alt="image">
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo">Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Building a Unified Enterprise PMIS for Portfolio-Wide
+                  Visibility and Control
+                </h6>
+                <p>
+                  Unifying PMWeb and SharePoint to deliver real-time portfolio
+                  visibility, optimized resources, and enterprise-wide project
+                  control at scale
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br>
+                    Updated on : Mar 06, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a href="http://103.127.29.123/auxaitech/blog/breaking-data-silos-with-pmweb-and-sharepoint-for-enterprise-project-control">
+                  <img src="http://103.127.29.123/auxaitech/assets/blog/d9a4c7396bde977a497ace10a574dccb.webp" alt="image">
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo">Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Breaking Data Silos with PMWeb and SharePoint for Enterprise
+                  Project Control
+                </h6>
+                <p>
+                  Integrating PMWeb and SharePoint to unify project data,
+                  streamline workflows, and enable real-time enterprise
+                  decision-making
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br>
+                    Updated on : Mar 09, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a href="http://103.127.29.123/auxaitech/blog/scaling-project-controls-across-multiple-construction-sites-with-pmweb">
+                  <img src="http://103.127.29.123/auxaitech/assets/blog/d3d6258e29551dc2cb95985abe623eef.png" alt="image">
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo">Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Scaling Project Controls Across Multiple Construction Sites
+                  with PMWeb
+                </h6>
+                <p>
+                  Driving scalable project control, real-time cost visibility,
+                  and seamless collaboration across multi-site construction
+                  operations using PMWeb
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br>
+                    Updated on : Mar 09, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =============================End our blog================================= -->
+    <section class="container-fluid p-0">
+      <img
+        src="http://103.127.29.123/auxaitech/assets/footer-upper.webp"
+        alt="Footer Upper"
+        class="img-fluid w-100"
+      />
+    </section>
+
+    <style>
+      .footer-banner {
+        background: #000;
+      }
+
+      .footer-overlay {
+        background: rgba(0, 0, 0, 0.95);
+      }
+
+      /* Title */
+      .footer-title {
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+
+      /* List */
+      .footer-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-list li {
+        margin-bottom: 10px;
+      }
+
+      .footer-list a {
+        display: inline-block;
+        color: #ccc;
+        text-decoration: none;
+        transition:
+          transform 0.25s ease,
+          color 0.25s ease;
+      }
+
+      .footer-list a:hover {
+        color: #177795;
+        transform: scale(1.05);
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .contact-item img {
+        width: 40px;
+        height: auto;
+      }
+
+      .contact-item span {
+        font-weight: 500;
+      }
+
+      .cir-center-logo img {
+        width: 345px; /* desktop size (adjust 180–220 if needed) */
+        height: auto;
+        object-fit: contain;
+      }
+
+      /* Mobile */
+
+      /* PERFECT SPACING LIKE IMAGE */
+      @media (min-width: 992px) {
+        .footer-banner .row > div {
+          padding-left: 25px;
+          padding-right: 25px;
+        }
+
+        .footer-contact {
+          margin-top: 10px;
+        }
+      }
+
+      /* Mobile Fix */
+      @media (max-width: 768px) {
+        .footer-title {
+          margin-top: 20px;
+        }
+
+        .footer-logo {
+          margin-bottom: 20px;
+        }
+      }
+    </style>
+
+    <!-- FOOTER BANNER + CONTENT -->
+    <footer class="footer-banner text-white">
+      <!-- upar skyline background automatic lagega -->
+      <div class="footer-overlay py-5">
+        <div class="container">
+          <div class="row gy-4 align-items-start">
+            <!-- Left logo + text -->
+            <div class="col-lg-4 col-md-6 d-flex justify-content-center">
+              <div class="cir-circle-wrapper">
+                <div class="cir-logo cir-center-logo">
+                  <img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/footer-logo.png "
+                    alt="Auxai"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Middle columns -->
+            <div class="col-md-4">
+              <div class="row">
+                <div class="col-6 col-sm-6">
+                  <h5 class="fw-semibold mb-3">Services</h5>
+                  <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                      <a href="implimentation.php" class="footer-link"
+                        >Implementation</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="managed-services.php" class="footer-link"
+                        >Managed Services</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="migration.php" class="footer-link">Migration</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="upgrade.php" class="footer-link">Upgrade</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="strategic-consultancy.php" class="footer-link"
+                        >Strategic Consultancy</a
+                      >
+                    </li>
+                    <li class="mb-2 fw-bold">
+                      <a href="javascrip:void(0);" class="footer-link">Blog</a>
+                    </li>
+                    <li class="mb-2 fw-bold">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Contact Us</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="col-6 col-sm-6">
+                  <h5 class="fw-semibold mb-3">Company</h5>
+                  <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/portfolio-managemnet.php"
+                        class="footer-link"
+                        >Portfolio Management</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/project-controls.php"
+                        class="footer-link"
+                        >Project Controls</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/field-management.php"
+                        class="footer-link"
+                        >Field Management</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/data-governance.php"
+                        class="footer-link"
+                        >Data Governance</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link">ERP</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link">CRM</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Data Analytics</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Asset Management</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right subscribe -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Speak To Our Expert</h5>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/email.png"
+                    width="55px"
+                    height="50px"
+                    alt=""
+                /></span>
+                sales@auxaitech.com
+              </p>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/phone.png"
+                    width="55px"
+                    height="50px"
+                    alt="" /></span
+                >+000 987 9876 87
+              </p>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/location.png"
+                    width="55px"
+                    height="50px"
+                    alt="" /></span
+                >Doha, Qatar
+              </p>
+            </div>
+          </div>
+
+          <hr class="border-secondary mt-5" />
+
+          <p class="small text-center mb-0 opacity-75">
+            Copyright © 2026. Auxai Technologies. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Scripts: jQuery + Owl Carousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  </body>
+  <script src="http://103.127.29.123/auxaitech/JS/script.js"></script>
+  <script>
+    document.querySelectorAll(".nav-link").forEach((link) => {
+      if (link.href === window.location.href) {
+        link.classList.add("active");
+      }
+    });
+
+    document.querySelectorAll(".dropdown-menu a").forEach((link) => {
+      if (link.href === window.location.href) {
+        link
+          .closest(".nav-item")
+          .querySelector(".nav-link")
+          .classList.add("active");
+      }
+    });
+
+    document.querySelectorAll(".dropdown-item").forEach((link) => {
+      if (link.href === window.location.href) {
+        link.classList.add("active");
+      }
+    });
+
+
+
+    // owl-carousel
+    $(document).ready(function () {
+        $("#services-carousel").owlCarousel({
+          loop: true, // infinite loop
+          margin: 20, // gap between items
+          nav: false, // no prev/next arrows (only bottom indicators + autoplay)
+          dots: true, // show indicators (bullets) as per requirement
+          autoplay: true,
+          autoplayTimeout: 2800, // smooth auto slide every 2.8 sec
+          autoplayHoverPause: true, // pause on hover (better UX)
+          autoplaySpeed: 700,
+          smartSpeed: 600,
+          rtl: true, // RIGHT TO LEFT automatic play direction!
+          responsive: {
+            0: {
+              items: 1, // 1 card on mobile
+              margin: 12,
+              stagePadding: 5,
+            },
+            600: {
+              items: 2, // 2 cards on small tablets
+              margin: 16,
+            },
+            900: {
+              items: 3, // 3 cards on medium screens
+              margin: 20,
+            },
+            1200: {
+              items: 4, // 4 boxes as desired on large screens
+              margin: 24,
+            },
+          },
+        });
+      });
+
+    //   ========
+document.addEventListener("DOMContentLoaded", function() {
+    const toggleBtn = document.getElementById('wcuToggleBtn');
+    const extraBoxes = document.querySelectorAll('.wcu-box.wcu-extra');
+
+    // Agar extra boxes nahi hain toh button ko pehle hi hata do
+    if (extraBoxes.length === 0) {
+        toggleBtn.style.display = 'none';
+        return;
+    }
+
+    toggleBtn.addEventListener('click', function() {
+        // Check karein ki kya boxes abhi dikh rahe hain
+        const isShowing = extraBoxes[0].classList.contains('wcu-show');
+
+        if (!isShowing) {
+            // Boxes dikhao
+            extraBoxes.forEach(box => {
+                box.classList.add('wcu-show');
+            });
+            toggleBtn.textContent = "View Less";
+        } else {
+            // Boxes chhupao
+            extraBoxes.forEach(box => {
+                box.classList.remove('wcu-show');
+            });
+            toggleBtn.textContent = "View More";
+            
+            // Wapas upar scroll karein (Optional)
+            document.querySelector('.wcu-main-section').scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+});
+
+    
+  </script>
+</html>

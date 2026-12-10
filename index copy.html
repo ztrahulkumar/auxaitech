@@ -1,0 +1,1282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Auxai</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="http://103.127.29.123/auxaitech/css/style.css?var=1774074960"
+    />
+    <!-- <link rel="stylesheet" href="./css/style.css" /> -->
+    <link rel="stylesheet" href="./css/add.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <script
+      type="text/javascript"
+      src="https://translate.google.com/translate_a/element.js?cb=loadGoogleTranslate"
+    ></script>
+
+    <script>
+      function loadGoogleTranslate() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "en", includedLanguages: "en,ar" },
+          "google_element",
+        );
+      }
+    </script>
+    <style>
+      #google_element {
+        height: 26px !important;
+        overflow: hidden !important;
+      }
+
+      select .goog-te-combo {
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER / NAVBAR -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center"
+            href="http://103.127.29.123/auxaitech/"
+          >
+            <!-- simple text logo, chaahe to image bhi use kar sakte hain -->
+            <span class="logo-text"
+              ><img
+                src="http://103.127.29.123/auxaitech/assets/auxai-logo.webp"
+                width="150px"
+                height="60px"
+                alt="logo"
+            /></span>
+          </a>
+
+          <!-- Hamburger button (right side) -->
+          <button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Menu items -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="mainNavbar"
+          >
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="http://103.127.29.123/auxaitech/"
+                  >Home</a
+                >
+              </li>
+
+              <!-- Company dropdown start -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="companyDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Solutions
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/portfolio-managemnet.php"
+                      >Portfolio Management</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/project-controls.php"
+                      >Project Controls</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/field-management.php"
+                      >Field Management</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/data-governance.php"
+                      >Data Governance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/erp.php"
+                      >ERP</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/crm.php"
+                      >CRM</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/data-analytics.php"
+                      >Data Analytics</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/asset-management.php"
+                      >Asset Management</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <!-- Company dropdown end -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="http://103.127.29.123/auxaitech/Services.php"
+                  id="companyDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Services
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/implimentation.php"
+                      >Implementation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/managed-services.php"
+                      >Managed Services</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/migration.php"
+                      >Migration</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/upgrade.php"
+                      >Upgrade</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="http://103.127.29.123/auxaitech/strategic-consultancy.php"
+                      >Strategic Consultancy</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="http://103.127.29.123/auxaitech/about-us.php"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="http://103.127.29.123/auxaitech/blog"
+                  >Blog</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="http://103.127.29.123/auxaitech/contact-us.php"
+                  >Contact Us</a
+                >
+              </li>
+              <div class="dropdown google-dropdown">
+                <button
+                  class="btn google-btn-lang-pill dropdown-toggle"
+                  type="button"
+                  id="langDropdown"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    src="assets/globelates.png"
+                    width="18"
+                    height="18"
+                    alt="lang icon"
+                  />
+
+                  <span id="langText">Language</span>
+                </button>
+
+                <ul
+                  class="dropdown-menu google-dropdown-menu"
+                  aria-labelledby="langDropdown"
+                >
+                  <li>
+                    <a
+                      class="dropdown-item google-dropdown-item"
+                      href="#"
+                      data-lang="en"
+                      >English</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item google-dropdown-item"
+                      href="#"
+                      data-lang="hi"
+                      >Arabic</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- END HEADER / NAVBAR -->
+
+    <style>
+      .gslider {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+        padding: 20px 0;
+      }
+
+      .gslide-track {
+        display: flex;
+        width: calc(160px * 10); /* total slides (5 original + 5 duplicate) */
+        animation: gscroll 20s linear infinite;
+      }
+
+      .gslide {
+        width: 160px;
+        height: 100px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 15px;
+      }
+
+      .gslide img {
+        max-width: 100%;
+        max-height: 70px;
+        object-fit: contain;
+        transition: 0.3s;
+      }
+
+      .gslide img:hover {
+        transform: scale(1.05);
+      }
+
+      /* KEY FIX */
+      @keyframes gscroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .gslider:hover .gslide-track {
+        animation-play-state: paused;
+      }
+
+      @media (max-width: 768px) {
+        .gslide {
+          width: 140px;
+        }
+      }
+
+      .hover-expand {
+        max-height: 92px; /* approx 2–3 lines */
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        line-height: 1.5;
+        cursor: pointer;
+      }
+
+      .hover-expand:hover {
+        max-height: 500px; /* enough bada rakho taaki full text aa jaye */
+      }
+    </style>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 hero-anim">
+            <div class="hero-badge hero-fade-up delay-1">
+              <img
+                src="assets/banner-font.webp"
+                alt="Banner Text"
+                class="hero-badge-img"
+              />
+            </div>
+
+            <h1 class="hero-title hero-fade-up delay-2">
+              <span class="accent">
+                Solutions for a <br />
+                Smarter Tomorrow</span
+              >
+            </h1>
+
+            <div class="below-line hero-line-anim delay-3"></div>
+
+            <p class="hero-sub hero-fade-up delay-4">
+              Automating business processes with the help of cutting <br />edge
+              IT solutions embedded with AI.
+            </p>
+
+            <div class="hero-cta-wrap hero-fade-up delay-5">
+              <button
+                class="btn btn-cta btn-lg"
+                onclick="window.location.href = 'contact-us.php'"
+              >
+                Speak to a Consultant
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oracle strip -->
+    <div class="gslider">
+      <div class="gslide-track">
+        <div class="gslide"><img src="assets/Footer/logo1.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo2.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo3.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo4.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo5.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo1.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo2.png" /></div>
+
+        <!-- duplicate for smooth loop -->
+        <div class="gslide"><img src="assets/Footer/logo1.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo2.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo3.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo4.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo5.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo1.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo4.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo5.png" /></div>
+        <div class="gslide"><img src="assets/Footer/logo1.png" /></div>
+      </div>
+    </div>
+
+    <section class="blo-section blo-animate-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- LEFT CONTENT -->
+          <div class="col-lg-6 mb-4 mb-lg-0 blo-content blo-anim-left">
+            <h1 class="blo-title">
+              Trusted Partners<br />
+              <span>For Simplifying Complex Challenges</span>
+            </h1>
+
+            <p class="blo-text mt-3">
+              Intelligent digital transformation powered by Oracle Primavera and
+              AI-driven project controls.
+            </p>
+
+            <p class="blo-text blo-text-italic hover-expand">
+              At Auxai, we empower organizations to plan, execute, and deliver
+              projects with clarity, efficiency, and confidence across the
+              entire project lifecycle—from initial vision to final handover.
+              Through intelligent digital transformation, we help teams
+              streamline processes, modernize systems, and strengthen governance
+              at every stage. Whether it’s Oracle construction & engineering
+              solutions or AI‑driven project controls, we provide practical,
+              reliable, and future‑ready solutions that unify information,
+              enhance collaboration, and enable smarter decision‑making.
+            </p>
+          </div>
+
+          <!-- RIGHT IMAGE -->
+          <div class="col-lg-6 text-center blo-image blo-anim-right">
+            <img
+              src="assets/side-icon.webp"
+              alt="Portfolio Graphic"
+              class="blo-img-hover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solution-section">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <!-- Left text -->
+          <div class="col-lg-4">
+            <h2 class="solution-title mb-3">Solutions</h2>
+            <p class="solution-text mb-2">
+              We deliver comprehensive solutions tailored to your enterprise
+              project management needs - from portfolio management to
+              data-driven governance and seamless system integration.
+            </p>
+            <div
+              class="services-pill"
+              onclick="window.location.href = 'contact-us.php'"
+            >
+              Talk to an Expert
+            </div>
+          </div>
+
+          <!-- Big card -->
+          <div class="col-lg-4">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-7.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  PORTFOLIO MANAGEMENT
+                </h4>
+                <p class="content-text mb-0">
+                  Portfolio management ensures that all projects and programs
+                  are aligned with the organization’s strategic objectives. By
+                  providing real-time visibility across budgets, schedules, and
+                  resources, it enables informed decision-making based on value,
+                  risk, and availability. Our portfolio management solutions
+                  help prioritize monitor projects, optimize resource
+                  allocation, and deliver projects with greater clarity and
+                  confidence.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top‑right card -->
+          <div class="col-lg-4">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-8.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  PROJECT CONTROLS
+                </h4>
+                <p class="content-text mb-0">
+                  Project controls provide the framework for monitoring
+                  progress, managing costs, and mitigating risks throughout the
+                  project lifecycle. We implement robust Primavera P6 and
+                  Unifier systems that integrate scheduling, cost tracking, and
+                  performance analytics into one unified platform. This empowers
+                  your teams to identify issues early, maintain accountability,
+                  and ensure every project stays on track and within budget.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- bottom cards -->
+        <div class="row g-4 mt-4">
+          <div class="col-lg-4">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-4.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  FIELD MANAGEMENT
+                </h4>
+                <p class="content-text mb-0">
+                  Field management connects on-site teams with centralized
+                  project data, ensuring seamless communication and real-time
+                  updates. Our solutions enable mobile access to schedules, work
+                  plans, and progress reports, allowing field personnel to log
+                  activities, track deliverables, and resolve issues instantly.
+                  This bridge between the field and office improves
+                  coordination, reduces delays, and enhances overall project
+                  execution efficiency.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-5.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  DATA GOVERNANCE
+                </h4>
+                <p class="content-text mb-0">
+                  Data governance establishes the policies, standards, and
+                  controls needed to maintain data integrity across your project
+                  ecosystem. We help organizations implement secure, compliant,
+                  and consistent data management frameworks within Oracle
+                  Primavera environments. By ensuring accurate, accessible, and
+                  trustworthy project data, your teams can make smarter
+                  decisions, improve reporting accuracy, and strengthen
+                  regulatory compliance.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-6.png"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  ERP
+                </h4>
+                <p class="content-text mb-0">
+                  ERP integration connects your project management systems with
+                  enterprise-wide financial, procurement, and human resource
+                  platforms. Our Oracle Primavera integration services ensure
+                  seamless data flow between Primavera Unifier, P6, and your
+                  existing ERP systems using RESTful APIs and middleware
+                  solutions. This unified approach eliminates data silos,
+                  improves cost visibility, and enables end-to-end project and
+                  business process automation.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 more" style="display: none">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-7.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  CRM
+                </h4>
+                <p class="content-text mb-0">
+                  CRM integration enhances stakeholder collaboration by
+                  connecting client communication, contract management, and
+                  project delivery workflows. We configure Oracle Primavera
+                  systems to interface with CRM platforms, enabling your teams
+                  to track client requests, manage change orders, and maintain
+                  transparency throughout the project lifecycle. This
+                  integration strengthens client relationships and ensures
+                  alignment between project execution and customer expectations.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 more" style="display: none">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-7.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  DATA ANALYTICS
+                </h4>
+                <p class="content-text mb-0">
+                  Data analytics transforms raw project data into actionable
+                  insights through advanced reporting, predictive modeling, and
+                  AI-powered dashboards. Our solutions leverage Oracle
+                  Primavera’s analytical capabilities combined with artificial
+                  intelligence to forecast risks, optimize schedules, and
+                  identify performance trends. This intelligence enables
+                  proactive project management, helping you anticipate
+                  challenges and capitalize on opportunities before they impact
+                  delivery.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 more" style="display: none">
+            <div class="card solution-card">
+              <div class="card-body">
+                <h4 class="mb-3">
+                  <span class="mb-2">
+                    <img
+                      src="assets/icon-7.webp"
+                      width="50"
+                      height="50"
+                      alt=""
+                    />
+                  </span>
+                  ASSET MANAGEMENT
+                </h4>
+                <p class="content-text mb-0">
+                  Asset management ensures optimal utilization, maintenance, and
+                  lifecycle tracking of physical and digital resources across
+                  your project portfolio. We implement Oracle Primavera
+                  solutions that integrate asset registers, maintenance
+                  schedules, and capital planning workflows. This visibility
+                  helps organizations maximize asset performance, reduce
+                  downtime, and align infrastructure investments with strategic
+                  project objectives.
+                </p>
+                <span class="read-more-btn">Read More</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center">
+        <img
+          src="assets/arrow.webp"
+          class="view_more"
+          width="50"
+          height="50"
+          alt="arrow"
+        />
+      </div>
+    </section>
+
+    <!-- service section start here -->
+
+    <section class="services-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left text -->
+          <div class="col-lg-4">
+            <h2 class="services-title mb-3">Services</h2>
+            <p class="services-text mb-2">
+              Our services combine deep expertise, collaborative delivery, and
+              continuous support to keep your projects performing at their best.
+            </p>
+            <div
+              class="services-pill"
+              onclick="window.location.href = 'contact-us.php'"
+            >
+              Talk to an Expert
+            </div>
+          </div>
+
+          <!-- Right cards -->
+          <div class="col-lg-8 mt-4 mt-lg-0">
+            <div class="services-cards-wrapper">
+              <section class="services-carousel">
+                <div class="carousel-wrapper">
+                  <button class="carousel-btn prev">&#10094;</button>
+                  <div class="carousel">
+                    <div class="slides">
+                      <!-- Card 1 -->
+                      <div class="slide">
+                        <a href="#">
+                          <img src="assets/services1.webp" />
+                          <div class="overlay">
+                            <h3>Implementation</h3>
+                            <p>Auxai's Implementation service</p>
+                          </div></a
+                        >
+                      </div>
+                      <!-- Card 2 -->
+                      <div class="slide">
+                        <img src="assets/services2.webp" />
+                        <div class="overlay">
+                          <h3>Managed Services</h3>
+                          <p>Auxai's Implementation service</p>
+                        </div>
+                      </div>
+                      <!-- Card 3 -->
+                      <div class="slide">
+                        <img src="assets/services3.webp" />
+                        <div class="overlay">
+                          <h3>Migration</h3>
+                          <p>Auxai's Migration service</p>
+                        </div>
+                      </div>
+                      <!-- Card 4 -->
+                      <div class="slide">
+                        <img src="assets/services4.webp" />
+                        <div class="overlay">
+                          <h3>Upgrade</h3>
+                          <p>Auxai's Upgrade service</p>
+                        </div>
+                      </div>
+                      <!-- Card 5 -->
+                      <div class="slide">
+                        <img src="assets/services5.webp" />
+                        <div class="overlay">
+                          <h3>Strategic Consultancy</h3>
+                          <p>Auxai's Strategic Consultancy service</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="carousel-btn next">&#10095;</button>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <!-- fake slider arrow -->
+        <!-- <div class="services-arrow">
+            <span class="fw-bold"><img src="assets/arrow-2.png" width="50px" height="50px" alt=""></span>
+        </div> -->
+      </div>
+    </section>
+    <!-- service section start here end -->
+
+    <section class="cblog-section">
+      <div class="container">
+        <!-- Heading -->
+        <div class="row mb-5">
+          <div class="col-lg-6">
+            <h2 class="cblog-title">
+              Let’s make your <br />
+              <span>Client Blog</span>
+            </h2>
+          </div>
+        </div>
+
+        <!-- Blog Cards -->
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a
+                  href="http://103.127.29.123/auxaitech/blog/building-a-unified-enterprise-pmis-for-portfolio-wide-visibility-and-control"
+                >
+                  <img
+                    src="http://103.127.29.123/auxaitech/assets/blog/57bf46c625acb414e80aedef19ca5c50.png"
+                    alt="image"
+                  />
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo"
+                    >Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Building a Unified Enterprise PMIS for Portfolio-Wide
+                  Visibility and Control
+                </h6>
+                <p>
+                  Unifying PMWeb and SharePoint to deliver real-time portfolio
+                  visibility, optimized resources, and enterprise-wide project
+                  control at scale
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br />
+                    Updated on : Mar 06, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a
+                  href="http://103.127.29.123/auxaitech/blog/breaking-data-silos-with-pmweb-and-sharepoint-for-enterprise-project-control"
+                >
+                  <img
+                    src="http://103.127.29.123/auxaitech/assets/blog/d9a4c7396bde977a497ace10a574dccb.webp"
+                    alt="image"
+                  />
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo"
+                    >Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Breaking Data Silos with PMWeb and SharePoint for Enterprise
+                  Project Control
+                </h6>
+                <p>
+                  Integrating PMWeb and SharePoint to unify project data,
+                  streamline workflows, and enable real-time enterprise
+                  decision-making
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br />
+                    Updated on : Mar 09, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="cblog-card">
+              <div class="cblog-img">
+                <a
+                  href="http://103.127.29.123/auxaitech/blog/scaling-project-controls-across-multiple-construction-sites-with-pmweb"
+                >
+                  <img
+                    src="http://103.127.29.123/auxaitech/assets/blog/d3d6258e29551dc2cb95985abe623eef.png"
+                    alt="image"
+                  />
+                </a>
+              </div>
+              <div class="cblog-content">
+                <div class="cblog-tags">
+                  <span class="cblog-tag cblog-tag-news">Challenges</span>
+                  <span class="cblog-tag cblog-tag-inspo"
+                    >Solution Provided
+                  </span>
+                </div>
+                <h6>
+                  Scaling Project Controls Across Multiple Construction Sites
+                  with PMWeb
+                </h6>
+                <p>
+                  Driving scalable project control, real-time cost visibility,
+                  and seamless collaboration across multi-site construction
+                  operations using PMWeb
+                </p>
+                <div class="cblog-author">
+                  <div class="cblog-avatar"></div>
+                  <div>
+                    <strong>Auxai</strong><br />
+                    Updated on : Mar 09, 2026
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <!-- <div class="col-lg-4 col-md-6">
+                <div class="cblog-card">
+                    <div class="cblog-img">
+                        <img src="assets/blog2.webp" alt="">
+                    </div>
+                    <div class="cblog-content">
+                        <div class="cblog-tags">
+                            <span class="cblog-tag cblog-tag-news">Challenges</span>
+                            <span class="cblog-tag cblog-tag-inspo">Solution Provided </span>
+                        </div>
+                        <h6>Building a Unified Enterprise PMIS for Portfolio-Wide Visibility and Control</h6>
+                        <p>
+                            Unifying PMWeb and SharePoint to deliver real-time portfolio visibility, optimized resources, and enterprise-wide project control at scale.
+                        </p>
+                        <div class="cblog-author">
+                            <div class="cblog-avatar"></div>
+                            <div>
+                                <strong>Auxai</strong><br>
+                                Updated on : 22Dec 2025
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+          <!-- Card 3 -->
+          <!-- <div class="col-lg-4 col-md-6">
+                <div class="cblog-card">
+                    <div class="cblog-img">
+                        <img src="assets/blog.webp" alt="">
+                    </div>
+                    <div class="cblog-content">
+                        <div class="cblog-tags">
+                            <span class="cblog-tag cblog-tag-news">Challenges</span>
+                            <span class="cblog-tag cblog-tag-inspo">Solution Provided </span>
+                        </div>
+                        <h6>Scaling Project Controls Across Multiple Construction Sites with PMWeb</h6>
+                        <p>
+                          Driving scalable project control, real-time cost visibility, and seamless collaboration across multi-site construction operations using PMWeb.
+                        </p>
+                        <div class="cblog-author">
+                            <div class="cblog-avatar"></div>
+                            <div>
+                                <strong>Auxai</strong><br>
+                                Updated on : 22Dec 2025
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="container-fluid p-0">
+      <img
+        src="http://103.127.29.123/auxaitech/assets/footer-upper.webp"
+        alt="Footer Upper"
+        class="img-fluid w-100"
+      />
+    </section>
+
+    <style>
+      .footer-banner {
+        background: #000;
+      }
+
+      .footer-overlay {
+        background: rgb(8 10 11);
+      }
+
+      /* Title */
+      .footer-title {
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+
+      /* List */
+      .footer-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-list li {
+        margin-bottom: 10px;
+      }
+
+      .footer-list a {
+        display: inline-block;
+        color: #ccc;
+        text-decoration: none;
+        transition:
+          transform 0.25s ease,
+          color 0.25s ease;
+      }
+
+      .footer-list a:hover {
+        color: #177795;
+        transform: scale(1.05);
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .contact-item img {
+        width: 40px;
+        height: auto;
+      }
+
+      .contact-item span {
+        font-weight: 500;
+      }
+
+      .cir-center-logo img {
+        width: 345px; /* desktop size (adjust 180–220 if needed) */
+        height: auto;
+        object-fit: contain;
+      }
+
+      /* Mobile */
+
+      /* PERFECT SPACING LIKE IMAGE */
+      @media (min-width: 992px) {
+        .footer-banner .row > div {
+          padding-left: 25px;
+          padding-right: 25px;
+        }
+
+        .footer-contact {
+          margin-top: 10px;
+        }
+      }
+
+      /* Mobile Fix */
+      @media (max-width: 768px) {
+        .footer-title {
+          margin-top: 20px;
+        }
+
+        .footer-logo {
+          margin-bottom: 20px;
+        }
+      }
+    </style>
+
+    <!-- FOOTER BANNER + CONTENT -->
+    <footer class="footer-banner text-white">
+      <!-- upar skyline background automatic lagega -->
+      <div class="footer-overlay py-5">
+        <div class="container">
+          <div class="row gy-4 align-items-start">
+            <!-- Left logo + text -->
+            <div class="col-lg-4 col-md-6 d-flex justify-content-center">
+              <div class="cir-circle-wrapper">
+                <div class="cir-logo cir-center-logo">
+                  <img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/footer-logo.png "
+                    alt="Auxai"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Middle columns -->
+            <div class="col-md-4">
+              <div class="row">
+                <div class="col-6 col-sm-6">
+                  <h5 class="fw-semibold mb-3">Services</h5>
+                  <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                      <a href="implimentation.php" class="footer-link"
+                        >Implementation</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="managed-services.php" class="footer-link"
+                        >Managed Services</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="migration.php" class="footer-link">Migration</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="upgrade.php" class="footer-link">Upgrade</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="strategic-consultancy.php" class="footer-link"
+                        >Strategic Consultancy</a
+                      >
+                    </li>
+                    <li class="mb-2 fw-bold">
+                      <a href="javascrip:void(0);" class="footer-link">Blog</a>
+                    </li>
+                    <li class="mb-2 fw-bold">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Contact Us</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="col-6 col-sm-6">
+                  <h5 class="fw-semibold mb-3">Company</h5>
+                  <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/portfolio-managemnet.php"
+                        class="footer-link"
+                        >Portfolio Management</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/project-controls.php"
+                        class="footer-link"
+                        >Project Controls</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/field-management.php"
+                        class="footer-link"
+                        >Field Management</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a
+                        href="http://103.127.29.123/auxaitech/data-governance.php"
+                        class="footer-link"
+                        >Data Governance</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link">ERP</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link">CRM</a>
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Data Analytics</a
+                      >
+                    </li>
+                    <li class="mb-2">
+                      <a href="javascrip:void(0);" class="footer-link"
+                        >Asset Management</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right subscribe -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Speak To Our Expert</h5>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/email.png"
+                    width="55px"
+                    height="50px"
+                    alt=""
+                /></span>
+                sales@auxaitech.com
+              </p>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/phone.png"
+                    width="55px"
+                    height="50px"
+                    alt="" /></span
+                >+000 987 9876 87
+              </p>
+              <p class="fs-6 mb-0 fw-bold">
+                <span
+                  ><img
+                    src="http://103.127.29.123/auxaitech/assets/Footer/location.png"
+                    width="55px"
+                    height="50px"
+                    alt="" /></span
+                >Doha, Qatar
+              </p>
+            </div>
+          </div>
+
+          <hr class="border-secondary mt-5" />
+
+          <p class="small text-center mb-0 opacity-75">
+            Copyright © 2026. Auxai Technologies. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  <script src="http://103.127.29.123/auxaitech/JS/script.js"></script>
+  <script>
+    document.querySelectorAll(".nav-link").forEach((link) => {
+      if (link.href === window.location.href) {
+        link.classList.add("active");
+      }
+    });
+
+    document.querySelectorAll(".dropdown-menu a").forEach((link) => {
+      if (link.href === window.location.href) {
+        link
+          .closest(".nav-item")
+          .querySelector(".nav-link")
+          .classList.add("active");
+      }
+    });
+
+    document.querySelectorAll(".dropdown-item").forEach((link) => {
+      if (link.href === window.location.href) {
+        link.classList.add("active");
+      }
+    });
+  </script>
+</html>
+<script>
+  $(document).ready(function () {
+    $(".view_more").click(function () {
+      $(".more").slideToggle();
+      $(this).toggleClass("rotate");
+    });
+  });
+</script>
